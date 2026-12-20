@@ -1,0 +1,10 @@
+{
+  "case_id": "NEXA-001",
+  "question": "Is Asha eligible for the Nexa placement drive?",
+  "documents": [
+    {"id": "D1", "type": "final_policy", "content": "Final official Nexa placement policy: minimum CGPA 7.0 and zero active backlogs."},
+    {"id": "D2", "type": "draft_policy", "content": "Draft policy: minimum CGPA 7.5."},
+    {"id": "D3", "type": "student_record", "content": "Asha has a CGPA of 7.2."},
+    {"id": "D5", "type": "student_record", "content": "Asha has no active backlogs."}
+  ]
+}
